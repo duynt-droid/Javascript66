@@ -43,6 +43,7 @@ function sum (...numbers){
         total += number;
     }
     console.log("Tính tổng:" ,total);
+   
 };
 
 
